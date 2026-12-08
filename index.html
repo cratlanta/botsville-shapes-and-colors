@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shapes &amp; Colors · Botsville USA</title>
+<meta name="description" content="Shapes and Colors: tap the shape or color that is asked for. A gentle matching game for little builders.">
+<meta name="theme-color" content="#bfe6ff">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="o-circle" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="currentColor" stroke="#5b4a7a" stroke-width="5"/><ellipse cx="38" cy="40" rx="8" ry="12" fill="#fff" opacity=".45"/></symbol>
+      <symbol id="o-square" viewBox="0 0 100 100"><rect x="16" y="16" width="68" height="68" rx="12" fill="currentColor" stroke="#5b4a7a" stroke-width="5"/><rect x="26" y="24" width="22" height="10" rx="5" fill="#fff" opacity=".4"/></symbol>
+      <symbol id="o-triangle" viewBox="0 0 100 100"><path d="M50 16L88 80H12z" fill="currentColor" stroke="#5b4a7a" stroke-width="5" stroke-linejoin="round"/><path d="M44 40l6-10 4 8" stroke="#fff" stroke-width="4" fill="none" opacity=".4" stroke-linecap="round"/></symbol>
+      <symbol id="o-star" viewBox="0 0 100 100"><path d="M50 10L61.2 38.6 91.8 40.4 68.1 59.9 75.9 89.6 50 73 24.1 89.6 31.9 59.9 8.2 40.4 38.8 38.6Z" fill="currentColor" stroke="#5b4a7a" stroke-width="5" stroke-linejoin="round"/></symbol>
+      <symbol id="o-heart" viewBox="0 0 100 100"><path d="M50 86S18 62 16 40c-2-16 16-26 28-16 4 4 6 8 6 8s2-4 6-8c12-10 30 0 28 16-2 22-34 46-34 46z" fill="currentColor" stroke="#5b4a7a" stroke-width="5" stroke-linejoin="round"/><ellipse cx="36" cy="38" rx="6" ry="9" fill="#fff" opacity=".4"/></symbol>
+      <symbol id="o-diamond" viewBox="0 0 100 100"><path d="M50 10L90 50 50 90 10 50z" fill="currentColor" stroke="#5b4a7a" stroke-width="5" stroke-linejoin="round"/><path d="M50 22l26 28" stroke="#fff" stroke-width="4" opacity=".35" stroke-linecap="round"/></symbol>
+    </defs>
+  </svg>
+  <header class="site-header">
+    <a class="all-games-btn" href="https://botsvilleusa.com/games/">&#8592; All games</a>
+    <a class="logo-link" href="https://botsvilleusa.com/" aria-label="Botsville USA home"><img class="logo" src="img/logo-340.png" alt="Botsville USA" width="150" height="67"></a>
+    <span class="title-pill">Shapes &amp; Colors</span>
+  </header>
+  <main id="app">
+    <section id="start" class="screen card" aria-labelledby="start-h">
+      <div class="hero-row" aria-hidden="true">
+        <svg class="ob fill-red"><use href="#o-circle"/></svg>
+        <svg class="ob fill-blue"><use href="#o-square"/></svg>
+        <svg class="ob fill-yellow"><use href="#o-star"/></svg>
+        <svg class="ob fill-green"><use href="#o-triangle"/></svg>
+      </div>
+      <h1 id="start-h">Tap the shape or color!</h1>
+      <p class="lead">Look at the prompt, then tap the picture that matches.</p>
+      <div class="modes">
+        <button class="btn mode" type="button" data-mode="easy"><span class="big">Easy</span><span class="small">Pick from 3 pictures</span></button>
+        <button class="btn btn-blue mode" type="button" data-mode="big"><span class="big">Big Kid</span><span class="small">Pick from 4 pictures</span></button>
+      </div>
+    </section>
+    <section id="play" class="screen card" hidden aria-label="Shapes and Colors game">
+      <div class="topbar">
+        <button class="icon-btn" id="home" type="button" aria-label="Back to start">&#8962;</button>
+        <ol class="dots" id="dots" aria-label="Progress"></ol>
+        <span class="count" id="count"></span>
+      </div>
+      <div class="prompt">
+        <p class="prompt-text" id="promptText"></p>
+        <button class="btn hear" id="hear" type="button" aria-label="Hear it again" hidden><span aria-hidden="true">&#128264;</span> Hear it</button>
+      </div>
+      <p class="ask" id="ask">Tap the one that matches.</p>
+      <div class="choices" id="choices" role="group"></div>
+      <p class="oops" id="oops" aria-live="polite"></p>
+      <div class="after" id="after" hidden>
+        <p class="praise" id="praise"></p>
+        <button class="btn btn-blue next" id="next" type="button">Next &#10140;</button>
+      </div>
+    </section>
+    <section id="done" class="screen card" hidden aria-labelledby="done-h">
+      <div class="confetti" id="confetti" aria-hidden="true"></div>
+      <div class="party-icons" aria-hidden="true">
+        <svg class="ob fill-purple"><use href="#o-star"/></svg>
+        <svg class="ob fill-orange"><use href="#o-heart"/></svg>
+        <svg class="ob fill-blue"><use href="#o-diamond"/></svg>
+      </div>
+      <h2 id="done-h">Hooray! You found every shape and color!</h2>
+      <p class="lead">Your eyes are sharp today.</p>
+      <div class="modes">
+        <button class="btn" id="again" type="button">Play again</button>
+        <button class="btn btn-blue" id="switch" type="button">Try the other level</button>
+      </div>
+    </section>
+  </main>
+<footer class="site-footer">
+  <p>Botsville USA · Shapes &amp; Colors</p>
+  <p class="foot-grownups">Grown-ups: the links below go to the Botsville USA website.</p>
+  <p class="foot-links"><a href="https://botsvilleusa.com/games/">More Botsville games</a> · <a href="https://botsvilleusa.com/privacy/">Privacy</a></p>
+  <small>&copy; 2026 Botsville USA</small>
+</footer>
+<script src="game.js"></script>
+</body>
+</html>
