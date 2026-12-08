@@ -17,6 +17,8 @@ There is no sign-up, no typing and no score saved anywhere. This copy of the gam
 
 **Play it live:** https://botsvilleusa.com/games/shapes/
 
+**Play it here:** https://cratlanta.github.io/botsville-shapes-and-colors/
+
 ## How it was built
 
 Nana started building with Grok Bot teams in October 2026, with no coding experience. Her bot teams wrote the code and tested the game. Nana approved the changes before they went on the website.
