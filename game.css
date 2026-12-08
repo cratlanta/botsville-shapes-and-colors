@@ -108,3 +108,6 @@ a.all-games-btn:focus-visible{outline:4px solid #ff8a00;outline-offset:3px}
 @media (min-width:700px){
   a.all-games-btn{flex:0 0 auto;width:auto;margin-bottom:0}
 }
+
+/* Visually hidden, but still read aloud by screen readers (the play screen's main heading) */
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

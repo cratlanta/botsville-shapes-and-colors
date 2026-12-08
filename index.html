@@ -40,7 +40,8 @@
         <button class="btn btn-blue mode" type="button" data-mode="big"><span class="big">Big Kid</span><span class="small">Pick from 4 pictures</span></button>
       </div>
     </section>
-    <section id="play" class="screen card" hidden aria-label="Shapes and Colors game">
+    <section id="play" class="screen card" hidden aria-labelledby="play-h">
+      <h1 id="play-h" class="sr-only">Shapes and Colors game</h1>
       <div class="topbar">
         <button class="icon-btn" id="home" type="button" aria-label="Back to start">&#8962;</button>
         <ol class="dots" id="dots" aria-label="Progress"></ol>
@@ -79,6 +80,7 @@
   <p class="foot-links"><a href="https://botsvilleusa.com/games/">More Botsville games</a> · <a href="https://botsvilleusa.com/privacy/">Privacy</a></p>
   <small>&copy; 2026 Botsville USA</small>
 </footer>
+<script src="game-logic.js"></script>
 <script src="game.js"></script>
 </body>
 </html>
