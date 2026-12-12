@@ -7,7 +7,9 @@
   "scripts": {
     "test": "node --test \"test/*.test.js\"",
     "lint": "eslint .",
-    "start": "python3 -m http.server 8000"
+    "start": "python3 -m http.server 8000",
+    "check:assets": "node scripts/check-assets.js",
+    "check": "npm run lint && npm test && npm run check:assets"
   },
   "devDependencies": {
     "@eslint/js": "^9.0.0",
