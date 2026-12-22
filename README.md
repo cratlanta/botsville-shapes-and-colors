@@ -53,7 +53,7 @@ There is no sign-up, no typing and no score saved anywhere. This copy of the gam
 
 ## How it was built (honestly)
 
-Nana Carley started building with Grok Bot teams in October 2026, with no coding or AI experience. Her bot teams wrote the code and the tests. Nana approved the changes before they went on the website. This repo was first published on the evening of December 7, 2026 (ET), and the automatic tests and GitHub check were added in a later commit that same night, so the checks came after the game, not before it.
+Nana started building with Grok Bot teams in October 2026, with no coding or AI experience. Her bot teams wrote the code and the tests. Nana approved the changes before they went on the website. This repo was first published on the evening of December 7, 2026 (ET), and the automatic tests and GitHub check were added in a later commit that same night, so the checks came after the game, not before it.
 
 This is an independent project by Botsville USA. It is not affiliated with, endorsed by, or an official project of xAI or Grok.
 
